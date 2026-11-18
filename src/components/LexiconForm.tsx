@@ -7,6 +7,7 @@ import { books, bookOptions, bookSectionsOptions } from '@/utils/booksMetadata'
 import type { BookName } from '@/types'
 import createZodEnum from '@/utils/createZodEnum'
 import { useRouter } from 'next/navigation'
+import { BookOpen } from 'lucide-react'
 
 import { Button } from '@/components/ui/button'
 import {
@@ -110,74 +111,81 @@ export default function LexiconForm({
   }
 
   return (
-    <div className="font-sans w-full lg:w-[850px] sm:w-5/6 md: mx-auto mt-10 p-5">
+    <div className="min-w-0 flex-1 font-sans py-3">
       <Form {...form}>
         <form
           onSubmit={form.handleSubmit(onSubmit)}
-          className="box-border lg:space-x-5 flex flex-wrap lg:flex-nowrap lg:items-end flex-col md:flex-row"
+          className="box-border flex w-full min-w-0 flex-row flex-nowrap items-end gap-1 sm:gap-2"
         >
-          <div className="space-x-5 md:pr-5 lg:pr-0 mb-4 w-full md:w-3/5 lg:w-3/5 flex flew-row">
-            <FormField
-              control={form.control}
-              name="book"
-              render={({ field }) => (
-                <FormItem className="w-3/5">
-                  <FormLabel className="">Livre</FormLabel>
-                  <Select
-                    key={field.value}
-                    onValueChange={field.onChange}
-                    value={field.value}
-                  >
-                    <FormControl>
-                      <SelectTrigger>
-                        <SelectValue placeholder="Livre">
-                          {bookOptions.find(
-                            (book) => book.value === field.value
-                          )?.label ?? ''}
-                        </SelectValue>
-                      </SelectTrigger>
-                    </FormControl>
-                    <SelectContent>
-                      {bookSectionsOptions.map((section, id) => (
-                        <SelectGroup key={id}>
-                          <SelectLabel>{section.section}</SelectLabel>
-                          {section.options.map((option, id) => (
-                            <SelectItem value={option.value} key={id}>
-                              {option.label}
-                            </SelectItem>
-                          ))}
-                        </SelectGroup>
-                      ))}
-                    </SelectContent>
-                  </Select>
-                  <FormMessage />
-                </FormItem>
-              )}
-            />
-            <FormField
-              control={form.control}
-              name="chapters"
-              render={({ field }) => (
-                <FormItem className="w-2/5">
-                  <FormLabel className="">Chapitres</FormLabel>
+          {/* Livre */}
+          <FormField
+            control={form.control}
+            name="book"
+            render={({ field }) => (
+              <FormItem className="min-w-0 max-w-52 flex-[1.4] space-y-1 md:w-52 md:flex-none">
+                {/* <FormLabel className="whitespace-nowrap text-xs sm:text-sm">
+                  Livre
+                </FormLabel> */}
+                <Select
+                  key={field.value}
+                  onValueChange={field.onChange}
+                  value={field.value}
+                >
                   <FormControl>
-                    <Input
-                      placeholder="tous"
-                      {...field}
-                      value={field.value === '*' ? '' : field.value}
-                    />
+                    <SelectTrigger>
+                      <SelectValue placeholder="Livre">
+                        {bookOptions.find((book) => book.value === field.value)
+                          ?.label ?? ''}
+                      </SelectValue>
+                    </SelectTrigger>
                   </FormControl>
-                  <FormMessage />
-                </FormItem>
-              )}
-            />
-          </div>
+                  <SelectContent>
+                    {bookSectionsOptions.map((section, id) => (
+                      <SelectGroup key={id}>
+                        <SelectLabel>{section.section}</SelectLabel>
+                        {section.options.map((option, id) => (
+                          <SelectItem value={option.value} key={id}>
+                            {option.label}
+                          </SelectItem>
+                        ))}
+                      </SelectGroup>
+                    ))}
+                  </SelectContent>
+                </Select>
+                <FormMessage />
+              </FormItem>
+            )}
+          />
+          {/* Chapitres */}
+          <FormField
+            control={form.control}
+            name="chapters"
+            render={({ field }) => (
+              <FormItem className="min-w-0 max-w-28 flex-[0.8] space-y-1 md:w-28 md:flex-none">
+                {/* <FormLabel className="whitespace-nowrap text-xs sm:text-sm">
+                  Chapitres
+                </FormLabel> */}
+                <FormControl>
+                  <Input
+                    placeholder="tous"
+                    {...field}
+                    value={field.value === '*' ? '' : field.value}
+                  />
+                </FormControl>
+                <FormMessage />
+              </FormItem>
+            )}
+          />
+
+          {/* Occurences */}
           <FormField
             control={form.control}
             name="occurrences"
             render={({ field }) => (
-              <FormItem className="box-border mb-4 w-full md:w-2/5 lg:w-1/3">
-                <FormLabel className="">Nb. d&apos;occurrences</FormLabel>
+              <FormItem className="box-border min-w-0 max-w-52 flex-[1.2] space-y-1 md:w-52 md:flex-none">
+                {/* <FormLabel className="whitespace-nowrap text-xs sm:text-sm">
+                  Nb. d&apos;occurrences
+                </FormLabel> */}
                 <Select
                   key={field.value}
                   onValueChange={field.onChange}
@@ -186,9 +194,20 @@ export default function LexiconForm({
                   <FormControl>
                     <SelectTrigger>
                       <SelectValue placeholder="Nb d'occurrences">
-                        {occurenceOptions.find(
-                          (occ) => occ.value === field.value
-                        )?.label ?? ''}
+                        <>
+                          <span className="sm:hidden">
+                            {field.value === 'pegonburnet'
+                              ? 'Pegon'
+                              : field.value === '1000'
+                                ? '<1000×'
+                                : `<${field.value}×`}
+                          </span>
+                          <span className="hidden sm:inline">
+                            {occurenceOptions.find(
+                              (occ) => occ.value === field.value
+                            )?.label ?? ''}
+                          </span>
+                        </>
                       </SelectValue>
                     </SelectTrigger>
                   </FormControl>
@@ -211,10 +230,13 @@ export default function LexiconForm({
           />
           <Button
             type="submit"
-            size="sm"
-            className="font-sans font-medium grow-0 mx-auto mt-4 mb-4"
+            size="icon"
+            aria-label="Générer le lexique"
+            title="Générer le lexique"
+            className="!h-9 !w-9 !min-w-9 !max-w-9 !shrink-0 !p-0 font-sans font-medium lg:!w-auto lg:!max-w-none lg:!px-3"
           >
-            Générer le lexique
+            <BookOpen className="size-4 lg:hidden" aria-hidden="true" />
+            <span className="hidden lg:inline">Générer le lexique</span>
           </Button>
         </form>
       </Form>

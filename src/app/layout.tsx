@@ -3,7 +3,6 @@ import localFont from 'next/font/local'
 import './globals.css'
 import { GoogleTagManager } from '@next/third-parties/google'
 import { ThemeProvider } from '@/components/ThemeProvider'
-import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import FeedbackFormProvider from '@/components/CorrectionFormProvider'
 import { Toaster } from '@/components/ui/sonner'
@@ -67,7 +66,6 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <FeedbackFormProvider>
-            <Nav />
             {children}
             <Footer />
           </FeedbackFormProvider>

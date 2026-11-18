@@ -1,4 +1,5 @@
 import Title from '@/components/Title'
+import Nav from '@/components/Nav'
 import StrongTag from '@/components/StrongTag'
 import { Progress } from '@/components/ui/progress'
 import { db } from '@/lib/db'
@@ -39,6 +40,7 @@ export default async function ChangelogPage() {
     updatedWords &&
     updatedWords.length && (
       <div className="">
+        <Nav />
         <Title />
         <div className="container max-w-[600px] mx-auto px-4 mt-10">
           <h2 className="font-sans font-semibold text-2xl text-center">
