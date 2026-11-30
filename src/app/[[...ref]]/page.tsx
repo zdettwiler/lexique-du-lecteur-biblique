@@ -30,11 +30,14 @@ export default async function Home({ params }: HomePageProps) {
 
   return (
     <>
-      <header className="sticky top-0 z-30 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
+      <header className="w-full bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
         <Nav book={book} chapter={Number(chapters)} occurrences={occurrences} />
       </header>
-      <main className="container mx-auto dark:bg-red">
-        <Title compact={Boolean(book)} />
+      <main className="sticky top-0 h-dvh overflow-y-auto m-3 mt-0 p-20 bg-neutral-900 border border-neutral-800 rounded-2xl">
+        <p>
+          {book} {chapters} {occurrences}{' '}
+        </p>
+        {/* <Title compact={Boolean(book)} /> */}
         <Suspense
           fallback={
             <LoaderCircle className="animate-spin size-10 text-primary text-center mx-auto mt-10" />

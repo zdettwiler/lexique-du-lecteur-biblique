@@ -12,7 +12,7 @@ type Props = {
 
 export default function Nav({ book, chapters, occurrences }: Props) {
   return (
-    <nav className="flex flex-1 w-full px-8">
+    <nav className="flex flex-1 w-full p-3">
       <div className="justify-start flex items-center px-3">
         <Link
           href="/"
