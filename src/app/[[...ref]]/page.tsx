@@ -30,10 +30,15 @@ export default async function Home({ params }: HomePageProps) {
 
   return (
     <>
-      <header className="w-full bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
+      <header className="w-full bg-background backdrop-blur supports-[backdrop-filter]:bg-background/80">
         <Nav book={book} chapter={Number(chapters)} occurrences={occurrences} />
       </header>
-      <main className="sticky top-0 h-dvh overflow-y-auto m-3 mt-0 p-20 bg-neutral-900 border border-neutral-800 rounded-2xl">
+
+      <div className="sticky top-0 z-20 mx-2 -mb-6 bg-background flex flex-col pointer-events-none">
+        <div className="h-4 mt-2 rounded-t-2xl border-x border-t border-neutral-800 bg-neutral-900" />
+      </div>
+
+      <main className="mx-2 p-20 bg-neutral-900 border border-neutral-800 rounded-2xl">
         <p>
           {book} {chapters} {occurrences}{' '}
         </p>
@@ -60,6 +65,13 @@ export default async function Home({ params }: HomePageProps) {
           )}
         </Suspense>
       </main>
+
+      <div className="sticky bottom-0 z-20 mx-2 -mt-6 bg-background flex flex-col pointer-events-none">
+        <div className="h-4 mb-2 rounded-b-2xl border-x border-b border-neutral-800 bg-neutral-900" />
+      </div>
+      {/* <div className="sticky bottom-0 z-20 m-3 -mt-8 bg-background flex flex-col pointer-events-none min-h-[calc(100dvh-5rem)]">
+        <div className="h-8 flex-none rounded-b-2xl border-x border-b border-neutral-800 bg-neutral-900" />
+      </div> */}
     </>
   )
 }
