@@ -43,7 +43,7 @@ export default async function Home({ params }: HomePageProps) {
     <div className="fixed inset-0 flex h-dvh flex-col overflow-hidden overscroll-none bg-background">
       <Nav book={book} chapters={Number(chapters)} occurrences={occurrences} />
 
-      <main className="min-h-0 flex-1 p-3 pt-0">
+      <main className="min-h-0 flex-1 p-3 pt-0 max-w-[600px] md:ml-48">
         <Card className="flex h-full flex-col overflow-hidden rounded-2xl">
           <CardContent
             data-scroll-root
