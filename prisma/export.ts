@@ -60,7 +60,25 @@ async function exportTable<T>(exportTask: ExportTask<T>) {
   bar.update(total) // Force completion
 }
 
+async function buildBibleFreqMap(): Promise<Map<string, number>> {
+  const grouped = await prisma.bible.groupBy({
+    by: ['strong'],
+    _count: { _all: true }
+  })
+
+  const freqByStrong = new Map<string, number>()
+  for (const group of grouped) {
+    const strong = group.strong?.trim()
+    if (!strong) continue
+    freqByStrong.set(strong, group._count._all)
+  }
+
+  return freqByStrong
+}
+
 async function main() {
+  const bibleFreq = await buildBibleFreqMap()
+
   const exportLLB: ExportTask<LLB> = {
     table: 'LLB'.padEnd(10, ' '),
     path: 'llb.csv',
@@ -78,6 +96,7 @@ async function main() {
     ],
     parseRow: (row) => ({
       ...row,
+      freq: bibleFreq.get(row.strong?.trim() ?? '') ?? 0,
       updatedAt: row.updatedAt?.toISOString() ?? ''
     })
   }
