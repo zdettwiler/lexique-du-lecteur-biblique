@@ -74,7 +74,7 @@ export default async function Footer({ book, chapters, occurrences }) {
             </a> */}
           </p>
         </div>
-        <div>
+        <div className="min-w-[165px]">
           {/* LOGO IBB */}
           <a className="mr-3" href="https://www.institutbiblique.be">
             <svg
