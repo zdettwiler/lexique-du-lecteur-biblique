@@ -59,10 +59,10 @@ export default function ReferenceNavButtons({
   const nextRef = getRef('next', book, chapter)
 
   return (
-    <div className="flex flex-row justify-between mt-10">
+    <div className="flex flex-row justify-between">
       <Button
         type="submit"
-        size="xs"
+        size="lg"
         variant="outline"
         className="font-sans"
         asChild
@@ -73,7 +73,7 @@ export default function ReferenceNavButtons({
       </Button>
       <Button
         type="submit"
-        size="xs"
+        size="lg"
         variant="outline"
         className="font-sans"
         asChild

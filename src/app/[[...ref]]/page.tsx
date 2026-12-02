@@ -1,8 +1,6 @@
 import Title from '@/components/Title'
 import PDFLexicon from '@/components/PDFLexicon'
 import Lexicon from '@/components/Lexicon'
-import StickyNav from '@/components/StickyNav'
-import ReferenceNavButtons from '@/components/ReferenceNavButtons'
 import {
   Card,
   CardAction,
@@ -16,9 +14,12 @@ import { Suspense } from 'react'
 import { LoaderCircle } from 'lucide-react'
 import type { BookName } from '@/types'
 import Nav from '@/components/Nav'
+import Footer from '@/components/Footer'
 
 interface HomePageProps {
-  params: Promise<{ ref?: [BookName, string, string] }>
+  params: Promise<{
+    ref?: [BookName | undefined, string | undefined, string | undefined]
+  }>
 }
 
 export default async function Home({ params }: HomePageProps) {
@@ -33,6 +34,7 @@ export default async function Home({ params }: HomePageProps) {
         ]
       : [undefined, undefined, undefined]
 
+  console.log(book, chapters, occurrences)
   const isChapterRange =
     chapters === '' ||
     chapters === '*' ||
@@ -43,12 +45,13 @@ export default async function Home({ params }: HomePageProps) {
     <div className="fixed inset-0 flex h-dvh flex-col overflow-hidden overscroll-none bg-background">
       <Nav book={book} chapters={Number(chapters)} occurrences={occurrences} />
 
-      <main className="min-h-0 flex-1 p-3 pt-0 max-w-[600px] md:ml-48">
+      <main className="min-h-0 flex-1 p-2 pt-0">
         <Card className="flex h-full flex-col overflow-hidden rounded-2xl">
           <CardContent
             data-scroll-root
             className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-4"
           >
+            {/* <Title /> */}
             <Suspense
               fallback={
                 <LoaderCircle className="animate-spin size-10 text-primary text-center mx-auto mt-10" />
@@ -77,17 +80,11 @@ export default async function Home({ params }: HomePageProps) {
         </Card>
       </main>
 
-      <footer className="flex-none px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
-        <ReferenceNavButtons
-          book={book}
-          chapter={Number(chapters)}
-          occurrences={occurrences}
-        />
-      </footer>
-
-      {/* <div className="sticky bottom-0 z-20 shadow-t-md mx-3 bg-background flex flex-col pointer-events-none">
-        <div className="h-4 mb-3 rounded-b-2xl bg-white dark:bg-neutral-900 border-x border-b border-neutral-300 dark:border-neutral-800" />
-      </div> */}
+      <Footer
+        book={book}
+        chapter={Number(chapters)}
+        occurrences={occurrences}
+      />
     </div>
   )
 }
