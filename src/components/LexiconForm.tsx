@@ -111,7 +111,7 @@ export default function LexiconForm({
   }
 
   return (
-    <div className="min-w-0 flex-1 font-sans py-3">
+    <div className="min-w-0 flex-1 font-sans">
       <Form {...form}>
         <form
           onSubmit={form.handleSubmit(onSubmit)}
