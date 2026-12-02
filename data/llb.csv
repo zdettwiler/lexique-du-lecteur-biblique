@@ -407,7 +407,7 @@ G0416,ἀνεμίζομαι,,vb.,agiter par le vent,1,
 G0417,ἄνεμος,-ου,n. m.,"vent, tourbillon",31,2024-11-01T08:15:49.825Z
 G0418,ἀνένδεκτος,-ον,adj.,"impossible, inadmissible, inévitable",1,
 G0419,ἀνεξερεύνητος,-ον,adj.,"insondable, impénétrable",1,
-G0420,ἀνεξίκακος,-ον,adj.,ayant du support,1,
+G0420,ἀνεξίκακος,-ον,adj.,"résigné, patient, qui supporte la méchanceté",1,2026-12-02T13:38:04.233Z
 G0421,ἀνεξιχνίαστος,-ον,adj.,"introuvable, impénétrable, incompréhensible, insondable",2,
 G0422,ἀνεπαίσχυντος,-ον,adj.,"qui n’a pas à avoir honte, à être confus",1,
 G0423,ἀνεπίληπτος,-ον,adj.,"irréprochable, irrépréhensible",3,2026-08-29T13:32:33.240Z
@@ -460,7 +460,7 @@ G0470,ἀνταποκρίνομαι,,vb.,"répliquer, répondre en s’opposant
 G0472,ἀντέχω,,vb.,"(moy. et/ou pass.) s’attacher à, tenir fermement, demeurer ferme, honorer, venir en aide",4,
 G0473,ἀντί,,prép.,"(+G) au lieu de, plutôt que de, sur, pour",22,2025-07-18T19:37:56.971Z
 G0474,ἀντιβάλλω,,vb.,échanger,1,
-G0475,ἀντιδιατίθημι,,vb.,(moy. et/ou pass.) s’opposer,1,
+G0475,ἀντιδιατίθεμαι,,vb.,"(moy.) s’opposer, resister",1,2026-12-02T15:44:10.175Z
 G0476,ἀντίδικος,-ου,n. f.,"partie adverse, adversaire",5,
 G0477,ἀντίθεσις,-εως,n. f.,"opposition, sujet de dispute, objection",1,
 G0478,ἀντικαθίστημι,aor. ἀντικατέστην,vb.,"résister, s’opposer, tenir ferme contre",1,
@@ -491,7 +491,7 @@ G0502,ἄντλημα,-τος,n. n.,puiser,1,2024-11-01T08:15:49.825Z
 G0503,ἀντοφθαλμέω,,vb.,"tenir contre, faire face, résister",1,
 G0504,ἄνυδρος,-ον,adj.,"sans eau, sec, tari",4,
 G0505,ἀνυπόκριτος,-ον,adj.,"sans hypocrisie, sans déguisement, sincère",6,
-G0506,ἀνυπότακτος,-ον,adj.,"insoumis ; indiscipliné, désobéissant, rebelle",4,2026-10-15T13:41:10.013Z
+G0506,ἀνυπότακτος,-ον,adj.,"insoumis ; indiscipliné, désobéissant, rebelle",4,2026-10-15T13:41:10.013Z
 G0507,ἄνω,,adv.,au haut ; d’en haut,9,
 G0508,ἀνώγεον,,n. m.,"chambre haute, chambre à l’étage",2,
 G0509,ἄνωθεν,,adv.,d’en haut ; depuis le haut ; encore ; de nouveau ; depuis longtemps,13,
@@ -1137,7 +1137,7 @@ G1163,δεῖ,impf. ἔδει ; inf. δεῖν ; ptc. δέον ; subj. δέ
 G1164,δεῖγμα,-τος,n. n.,"exemple ; indice, preuve",1,2025-06-12T09:31:48.000Z
 G1165,δειγματίζω,,vb.,"faire un exemple, diffamer, produire",2,
 G1166,δείκνυμι,,vb.,montrer,33,2025-07-18T20:00:09.745Z
-G1167,δειλία,-ας,n. f.,"lâcheté",1,2026-10-14T15:36:31.480Z
+G1167,δειλία,-ας,n. f.,lâcheté,1,2026-10-14T15:36:31.480Z
 G1168,δειλιάω,,vb.,"être craintif, être timide, être peureux",1,
 G1169,δειλός,"-ή, -όν",adj.,"timide, qui manque d’assurance, craintif, lâche",3,
 G1170,δεῖνα,,n. m.,un tel,1,2024-11-01T08:15:49.825Z
@@ -2033,7 +2033,7 @@ G2104,εὐγενής,-ές,adj.,"noble, de haute naissance, de rang élevé, 
 G2105,εὐδία,-ας,n. f.,"beau temps, temps agréable",1,
 G2106,εὐδοκέω,,vb.,"être disposé, plaire, trouver bon ; prendre à cœur, trouver son plaisir",21,2025-07-16T13:35:28.124Z
 G2107,εὐδοκία,-ας,n. f.,bonne volonté ; souhait ; bon plaisir,9,2025-10-06T10:06:48.000Z
-G2108,εὐεργεσία,-ας,n. f.,"bonne œuvre",2,2026-10-16T12:56:10.064Z
+G2108,εὐεργεσία,-ας,n. f.,bonne œuvre,2,2026-10-16T12:56:10.064Z
 G2109,εὐεργετέω,,vb.,"faire du bien, être un bienfaiteur",1,
 G2110,εὐεργέτης,-ου,n. m.,"bienfaiteur, un titre d’honneur, décerné à celui qui a rendu des services dans sa région, et aux princes, équivalent à Soter, Pater Patriae",1,2024-11-01T08:15:49.825Z
 G2111,εὔθετος,-ον,adj.,"utile, convenable, approprié",3,
@@ -3143,7 +3143,7 @@ G3357,μετρίως,,adv.,"modérément, un peu, avec mesure",1,
 G3358,μέτρον,-ου,n. m.,"mesure, portion",14,
 G3359,μέτωπον,-ου,n. m.,front,8,
 G3360,μέχρι,,prép.,"jusqu’à, jusqu’à ce que",17,
-G3361,μή,,part. n.,"ne... pas, non",1065,2024-11-01T08:15:49.825Z
+G3361,μή,,part. n.,"ne... pas, non",1040,2024-11-01T08:15:49.825Z
 G3365,μηδαμῶς,,part. n.,"en aucun cas, d’aucune façon, nullement, non point",2,
 G3366,μηδέ,,part. / conj. / adv.,"*conj.* et ne... pas, mais ne... pas ▲︎ *part.* ni... ni ▲︎ *adv.* pas même",57,2026-10-07T11:45:49.825Z
 G3367,μηδείς,"μηδεμία, μηδέν",adj.,"personne, aucun, rien",90,2024-11-01T08:15:49.825Z
@@ -3157,7 +3157,7 @@ G3374,μηλωτή,-ῆς,n. f.,"peau de brebis, toison des moutons",1,
 G3375,μήν,μηνός,part.,"certes, vraiment, certainement",1,
 G3376,μήν,μηνός,n. f.,mois,18,
 G3377,μηνύω,,vb.,avertir ; déclarer ; montrer,4,
-G3379,μήποτε,,part. n.,"jamais ; de peur que, afin que",0,2025-10-06T07:39:46.161Z
+G3379,μήποτε,,part. n.,"jamais ; de peur que, afin que",25,2025-10-06T07:39:46.161Z
 G3380,μήπω,,adv. n.,ne… pas encore,2,
 G3382,μηρός,-οῦ,n. f.,cuisse,1,
 G3383,μήτε,,part. / conj. n.,"et pas, ni …ni …, pas ainsi",34,2024-11-01T08:15:49.825Z
@@ -3307,7 +3307,7 @@ G3538,νίπτω,aor. moy. impv. νίψαι,vb.,laver •︎ (moy.) se laver,
 G3539,νοέω,,vb.,comprendre ; penser ; considérer,14,
 G3540,νόημα,-τος,n. n.,pensée ; dessein ; entendement,6,
 G3541,νόθος,"-η, -ον",adj.,enfant illégitime,1,2024-11-01T08:15:49.825Z
-G3542,νομή,-ῆς,n. f.,"pâture ; propagation, extension (de gangrène)",2,2026-10-30T09:20:35.113Z
+G3542,νομή,-ῆς,n. f.,"pâture ; propagation, extension (de gangrène)",2,2026-10-30T09:20:35.113Z
 G3543,νομίζω,,vb.,"croire, penser, estimer",15,2026-10-15T13:35:11.380Z
 G3544,νομικός,"-ή, όν ; -οῦ",adj.,docteur de la loi,9,
 G3545,νομίμως,,adv.,"légitimement, d’une manière équitable, selon la loi",2,
@@ -3686,7 +3686,7 @@ G3932,παρθένεια,-ας,n. f.,virginité,1,
 G3933,παρθένος,-ου,n. m.,vierge,15,
 G3934,Πάρθος,-ου,adj.,Parthes = «un gage»,1,
 G3935,παρίημι,,vb.,"(pass.) lasser, être défaillant, relâché",1,
-G3936,παρίστημι,"fut. παραστήσω ; fut. moy. παραστήσομαι ; pf. παρέστηκα ; plpf. παρειστήκειν ; ptc. παρεστώς, παρεστηκώς ; 1aor. παρέστησα ; 2aor. παρέοτην",vb.,"placer à côté, présenter ; mettre à disposition, offrir ; prouver, démontrer ; (+D) assister, venir en aide",41,2026-10-27T08:27:52.894Z
+G3936,παρίστημι,"fut. παραστήσω ; fut. moy. παραστήσομαι ; pf. παρέστηκα ; plpf. παρειστήκειν ; ptc. παρεστώς, παρεστηκώς ; 1aor. παρέστησα ; 2aor. παρέοτην",vb.,"placer à côté, présenter ; mettre à disposition, offrir ; prouver, démontrer ; (+D) assister, venir en aide",41,2026-10-27T08:27:52.894Z
 G3937,Παρμενᾶς,-ᾶ,n. pr. m.,"Parménas = «constant, durable»",1,
 G3938,πάροδος,-ου,n. m.,"action de passer, passage",1,
 G3939,παροικέω,,vb.,"demeurer comme un étranger, séjourner",2,
@@ -3867,7 +3867,7 @@ G4115,πλατύνω,,vb.,élargir,3,
 G4116,πλατύς,"-εῖα, -ύ",n. / adj. f.,"large, grand, spacieux",10,
 G4117,πλέγμα,-τος,n. n.,tresse,1,
 G4118,πλεῖστος,,adj.,"grand, immense, nombreux",4,
-G4119,πλείων,,adj. comp.,"plus, plus grand, plus long ; plus nombreux",45,2024-11-01T08:15:49.825Z
+G4119,πλείων,,adj. comp.,"plus, plus grand, plus long ; plus nombreux",45,2024-11-01T08:15:49.825Z
 G4120,πλέκω,,vb.,"tresser, entrelacer ensemble",3,
 G4121,πλεονάζω,aor. opt. 3sg. πλεονάσαι,vb.,"abonder, dépasser en quantité, excéder",9,
 G4122,πλεονεκτέω,,vb.,"s’enrichir aux dépens, prendre avantage, exploiter, faire tort, circonvenir",5,
@@ -3879,7 +3879,7 @@ G4127,πληγή,-ῆς,n. f.,coup ; plaie,22,
 G4128,πλῆθος,-ους,n. m.,une multitude,31,2024-11-01T08:15:49.825Z
 G4129,πληθύνω,,vb.,croître ; prévaloir ; multiplier,12,
 G4130,πλήθω / πίμπλημι,,vb.,remplir,24,2025-07-18T15:35:44.084Z
-G4131,πλήκτης,-ου,n. m.,"homme violent",2,2026-10-22T13:25:15.024Z
+G4131,πλήκτης,-ου,n. m.,homme violent,2,2026-10-22T13:25:15.024Z
 G4132,πλήμμυρα,-ης,n. f.,"inondation, crue",1,
 G4133,πλήν,,conj.,cependant,31,2024-11-01T08:15:49.825Z
 G4134,πλήρης,-ες,adj.,"plein, rempli, complet",16,
@@ -3887,7 +3887,7 @@ G4135,πληροφορέω,,vb.,accomplir pleinement ; recevoir pleinement 
 G4136,πληροφορία,-ας,n. f.,"plénitude d’assurance, pleine assurance, pleine certitude, entière conviction",4,
 G4137,πληρόω,,vb.,"remplir, accomplir",85,2024-11-01T08:15:49.825Z
 G4138,πλήρωμα,-τος,n. n.,accomplissement ; plénitude ; ce qui est plein ; contenu ; partie ajoutée ; tout,17,
-G4139,πλησίον,,adv./prép.,"*adv.* près • (subst.) le prochain, le voisin ▲ *prép.* (+G) près de",17,2026-10-14T15:02:41.407Z
+G4139,πλησίον,,adv./prép.,"*adv.* près •︎ (subst.) le prochain, le voisin ▲︎ *prép.* (+G) près de",17,2026-10-14T15:02:41.407Z
 G4140,πλησμονή,-ῆς,n. f.,"satisfaction, contentement, rassasiement",1,
 G4141,πλήσσω,aor. pass. ἐπλήγην,vb.,"frapper, battre",1,
 G4142,πλοιάριον,-ου,n. m.,petite barque,4,
@@ -4450,7 +4450,7 @@ G4720,Στάχυς,-υος,n. pr. m.,Stachys = «un épi de blé»,1,
 G4721,στέγη,-ης,n. f.,"toit, couverture d’une habitation",3,
 G4722,στέγω,,vb.,"supporter, endurer",4,
 G4723,στεῖρα,-ας,adj.,stérile,4,
-G4724,στέλλομαι,,vb.,"éviter ; se retirer",2,2026-10-21T12:05:15.498Z
+G4724,στέλλομαι,,vb.,éviter ; se retirer,2,2026-10-21T12:05:15.498Z
 G4725,στέμμα,-τος,n. n.,"couronne, bandelette, guirlande",1,
 G4726,στεναγμός,-οῦ,n. f.,"soupir, gémissement",2,
 G4727,στενάζω,,vb.,"gémir, soupirer, murmurer",6,
@@ -4880,7 +4880,7 @@ G5172,τρυφή,-ῆς,n. f.,"délice, luxe, vie sensuelle, volupté",2,
 G5173,Τρυφῶσα,-ης,n. pr. f.,Tryphose = «délicate»,1,
 G5174,Τρωάς,-άδος,n. pr. f.,Troas = «un Troyen»,6,
 G5176,τρώγω,,vb.,"manger, mâcher",6,
-G5177,τυγχάνω,pf. τέτυχα ; inf. τυχεῖν ; aor. opt. 3sg. τύχοι ; ptc. neut. τυχόν,vb.,"(+G) obtenir, faire l'expérience de ; (+A) rencontrer, tomber sur (par hasard) • (+attrib.) se trouver (par hasard) ; il se trouve que • (aor. ptcp.) ordinaire • (aor. ptcp. n.) τυχόν peut-être • (opt.) εἰ τύχοι peut-être",11,2026-10-26T09:45:39.527Z
+G5177,τυγχάνω,pf. τέτυχα ; inf. τυχεῖν ; aor. opt. 3sg. τύχοι ; ptc. neut. τυχόν,vb.,"(+G) obtenir, faire l'expérience de ; (+A) rencontrer, tomber sur (par hasard) •︎ (+attrib.) se trouver (par hasard) ; il se trouve que •︎ (aor. ptcp.) ordinaire •︎ (aor. ptcp. n.) τυχόν peut-être •︎ (opt.) εἰ τύχοι peut-être",11,2026-10-26T09:45:39.527Z
 G5178,τυμπανίζω,,vb.,être torturé,1,
 G5179,τύπος,-ου,n. m.,"exemple, modèle, règle, image, marque, figure",16,2024-11-01T08:15:49.825Z
 G5180,τύπτω,,vb.,battre ; blesser ; frapper,13,
@@ -5231,7 +5231,7 @@ G5535,χρῄζω,,vb.,avoir besoin,5,
 G5536,χρῆμα,-τος,n. n.,"biens, richesses",6,
 G5537,χρηματίζω,,vb.,"avertir divinement, instruire",9,
 G5538,χρηματισμός,-οῦ,n. f.,réponse divine,1,
-G5539,χρήσιμος,"-η, -ον",adj.,"profit, utilité",1,
+G5539,χρήσιμος,"-η, -ον",adj.,"utile, avantageux",1,2026-11-17T10:36:30.383Z
 G5540,χρῆσις,-εως,n. f.,"usage, rapport, relation",2,
 G5541,χρηστεύομαι,,vb.,"être plein de bonté, rendre service",1,
 G5542,χρηστολογία,-ας,n. f.,"douce parole, belle parole, langage doucereux",1,
@@ -6697,8 +6697,8 @@ H1345,גְּאוּאֵל,,n. pr. m.,Guéuel = «majesté de Dieu»,1,
 H1346,גַּאֲוָה,,n. f.,"orgueil, majesté, se lever",19,
 H1347,גָּאוֹן,,n. m.,"exaltation, majesté, orgueil, excellence",49,
 H1348,גֵּאוּת,,n. f.,majesté,8,
-H1350,גָּאַל,,vb.,"racheter, venger, se venger, agir comme parent vengeur, vengeur de sang",104,
-H1351,גָּאַל,,vb.,"souiller, polluer, profaner",11,
+H1350,I גָּאַל,,vb.,"♦︎ I. racheter, venger, se venger, agir comme parent vengeur, vengeur de sang",104,
+H1351,II גָּאַל,,vb.,"♦︎ II. souiller, polluer, profaner",11,
 H1352,גֹּ֫אֶל,,n. m.,souillure,1,
 H1353,גְּאֻלָּה,,n. f.,"parenté, rédemption, droit de rachat, prix de rédemption",14,
 H1354,גַּב,,n.,"surface convexe, dos",13,
@@ -7419,7 +7419,7 @@ H2082,זָבַל,,vb.,"exalter, honorer, habiter avec",1,
 H2083,זְבֻל,,n. pr. m.,Zebul = «habitation»,6,
 H2084,זְבַן,,vb.,"acheter, gagner",1,
 H2085,זָג,,n. m.,(sens incertain),1,
-H2086,זֵד,,n. m.,"arrogant, orgueilleux, insolent, présomptueux",13,
+H2086,זֵד,,adj.,"arrogant, orgueilleux, insolent, présomptueux",13,2026-11-18T15:53:43.958Z
 H2087,זָדוֹן,,n. m.,"orgueil, insolence, présomption, arrogance",11,
 H2088,זֶה,,dém.,"ce, celui-ci, ici, qui, cecicela, l’un l’autre, un autre, tel",1179,
 H2090,זֹה,,dém.,"ce, cet, cette, ces",11,
@@ -8313,7 +8313,7 @@ H2990,יַבָּל,,n. m.,"écoulement, suppuration douloureuse, ulcère",1,
 H2991,יִבְלְעָם,,n. pr.,Jibleam = «dévorant le peuple»,3,
 H2992,יָבַם,,vb.,"(piel) faire un mariage selon la loi lévitique, exercer le droit de beau-frère",3,
 H2993,יָבָם,,n. m.,"beau-frère, frère du mari",2,
-H2994,יְבֵ֫מֶת,,n. f.,"belle-sœur",5,2026-10-16T08:28:10.092Z
+H2994,יְבֵ֫מֶת,,n. f.,belle-sœur,5,2026-10-16T08:28:10.092Z
 H2995,יַבְנְאֵל,,n. pr.,Jabneel = «Dieu fait construire»,2,
 H2996,יַבְנֶה,,n. pr.,Jabné = «construction de Dieu»,1,
 H2997,יִבְנְיָה,,n. pr. m.,Jibneja = «l’Éternel bâtit»,1,
@@ -8676,7 +8676,7 @@ H3369,יָקֹשׁ,,vb.,"leurrer, attirer, piéger, tendre un piège, préparer 
 H3370,יׇקְשָׁן,,n. pr. m.,Jokschan = «celui qui piège»,4,
 H3371,יׇקְתְאֵל,,n. pr.,Joktheel = «la bénédiction de Dieu»,2,
 H3372,יָרֵא,,vb.,"craindre, révérer, avoir peur",314,
-H3373,יָרֵא,,adj.,"craignant, révérant, timide • (subst.) celui qui craint",65,2026-10-26T12:23:00.054Z
+H3373,יָרֵא,,adj.,"craignant, révérant, timide •︎ (subst.) celui qui craint",65,2026-10-26T12:23:00.054Z
 H3374,יִרְאָה,,n. f.,"crainte, terreur",45,2024-11-01T08:15:49.825Z
 H3375,יִרְאוֹן,,n. pr.,Jireon = «celui qui craint»,1,
 H3376,יִרְאִיָּיה,,n. pr. m.,"Jireija = «l’Éternel voit, ou pourvoit»",2,
@@ -9040,7 +9040,7 @@ H3738,כָּרָה,,vb.,"creuser, faire une excavation, percer",14,
 H3739,כָּרָה,,vb.,"(qal) obtenir par commerce, acheter, traiter un marché",5,
 H3740,כֵּרָה,,n. f.,festin,1,
 H3741,כָּרָה,,n. f.,chaumière,1,
-H3742,כְּרוּב,,n. m.,"chérubin",91,
+H3742,כְּרוּב,,n. m.,chérubin,91,
 H3743,כְּרוּב,,n. pr.,Kerub = «bénédiction»,2,
 H3744,כָּרוֹז,,n. m.,un héraut,1,
 H3745,כְּרַז,,vb.,"(Aphel) publier par un héraut, proclamer, faire une proclamation",1,
@@ -9898,7 +9898,7 @@ H4612,מַעֲמָד,,n. m.,"un service, un office, une fonction, un rôle",5,
 H4613,מׇעֳמָ֑ד,,n. m.,"point d’appui, tenir au sol",1,
 H4614,מַעֲמָסָה,,n. f.,"une charge, un fardeau",1,
 H4615,מַעֲמַקִּים,,n. m.,profondeurs,5,
-H4616,מַ֫עַן,,prép./conj.,"*prép.* (+לְ) à cause de, pour, de peur que ▲ *conj.* (+לְ) afin que, pour que",272,2026-10-27T12:15:15.498Z
+H4616,מַ֫עַן,,prép./conj.,"*prép.* (+לְ) à cause de, pour, de peur que ▲︎ *conj.* (+לְ) afin que, pour que",272,2026-10-27T12:15:15.498Z
 H4617,מַעֲנֶה,,n. m.,"répondre, réponse",7,
 H4618,מַעֲנָה,,n. f.,"sol labouré, l’endroit pour une tâche",2,
 H4619,מַ֫עַץ,,n. pr. m.,"Maats = «courroux, colère»",1,
@@ -11506,7 +11506,7 @@ H6241,עִשָּׂרוֹן,,n. m.,"dixième partie, dîme",33,
 H6242,עֶשְׂרִים,,n.,"vingt, vingtième",315,
 H6243,עֶשְׂרִין,,n.,vingt,1,
 H6244,עָשֵׁשׁ,,vb.,"(qal) dépérir, manquer",3,
-H6245,עָשַׁת,,vb.,"(qal) être poli, être resplendissant ; (hitp.) penser, se souvenir",2,2026-09-29T07:25:14.032Z
+H6245,עָשַׁת,,vb.,"(qal) être poli, être resplendissant •︎ (hitp.) penser, se souvenir",2,2026-09-29T07:25:14.032Z
 H6246,עֲשִׁת,,vb.,"(P’al) penser, faire le plan de",1,
 H6247,עֶ֫שֶׁת,,n. m.,"plaque, dalle, quelque chose de fabriqué",1,
 H6248,עַשְׁתּוּת,,n. f.,"pensée, idée",1,
