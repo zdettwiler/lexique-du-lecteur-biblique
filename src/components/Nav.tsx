@@ -24,7 +24,7 @@ export default function Nav({
         />
       }
       darkModeSwitch={<DarkModeSwitch />}
-      compact={`${book} ${chapters} (${occurrences}×)`}
+      compact={`${book} ${chapters} (${occurrences === 'pegonburnet' ? 'Pegon/Burnet' : occurrences + '×'})`}
     />
   )
 }

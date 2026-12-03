@@ -23,7 +23,7 @@ export default async function Lexicon({ book, chapter, occurrences }: Props) {
 
   if (!res.ok) {
     return (
-      <div className="container max-w-[600px] mx-auto px-4 mt-10">
+      <div className="max-w-[600px] mx-auto mt-10">
         <ErrorAlert />
       </div>
     )
@@ -37,7 +37,7 @@ export default async function Lexicon({ book, chapter, occurrences }: Props) {
   const testament = lang === 'H' ? "l'Ancien Testament" : 'le Nouveau Testament'
 
   return (
-    <div className="container max-w-[600px] mx-auto px-4">
+    <div className="max-w-[600px] mx-auto">
       <div className="font-serif text-center mb-7">
         <div className="flex flex-row justify-center items-baseline justify-items-center">
           <h3 className="font-serif text-xl text-center italic uppercase tracking-[5px] mt-5 mb-3">
